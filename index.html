@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover,user-scalable=no,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
 
 <!-- PWA / Add to Home Screen -->
 <meta name="mobile-web-app-capable" content="yes">
@@ -72,6 +72,12 @@ body{
   padding-bottom:max(env(safe-area-inset-bottom),24px);
   /* smooth native scroll */
   -webkit-overflow-scrolling:touch;
+}
+@media (min-width:768px){
+  #scroll-body{ max-width:600px; }
+}
+@media (min-width:1024px){
+  #scroll-body{ max-width:680px; }
 }
 
 /* Header sticky */
